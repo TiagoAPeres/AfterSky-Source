@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 6ca41d55055d92645ac39f4146b045ea
+  - enabled: 1
+    path: Assets/Scenes/Main Game.unity
+    guid: 981c0833db4a718448fadb9a604bcd92
+  - enabled: 1
+    path: Assets/Scenes/Game Over.unity
+    guid: ec91a83eff5ba8d44a9f0cd7384b3f36
+  m_configObjects: {}
